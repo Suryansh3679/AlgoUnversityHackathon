@@ -1,0 +1,53 @@
+question,source,company,category,difficulty,round_type,date_scraped,url
+"Given an array of integers, find the maximum subarray sum",LeetCode,Google,Arrays,Medium,Technical Interview,10/06/2025,https://leetcode.com/problems/maximum-subarray/
+Design a scalable chat application like WhatsApp,Glassdoor,Meta,System Design,Hard,System Design,10/06/2025,"https://www.glassdoor.com/Interview/Meta-System-Design-Questions-EI_IE40772.0,4_KO5,17.htm"
+Implement a binary search tree with insert and delete operations,GeeksforGeeks,Microsoft,Trees,Medium,Technical Interview,10/06/2025,https://www.geeksforgeeks.org/binary-search-tree-data-structure/
+Find the longest palindromic substring in a string,LeetCode,Amazon,Strings,Medium,Technical Interview,10/06/2025,https://leetcode.com/problems/longest-palindromic-substring/
+Design a URL shortening service like bit.ly,Glassdoor,Apple,System Design,Hard,System Design,10/06/2025,"https://www.glassdoor.com/Interview/Apple-System-Design-Questions-EI_IE1138.0,5_KO6,18.htm"
+Implement a LRU (Least Recently Used) cache,LeetCode,Netflix,Data Structures,Medium,Technical Interview,10/06/2025,https://leetcode.com/problems/lru-cache/
+Find all pairs of integers in an array that sum to a target,GeeksforGeeks,Adobe,Arrays,Easy,Technical Interview,10/06/2025,https://www.geeksforgeeks.org/given-an-array-a-and-a-number-x-check-for-pair-in-a-with-sum-as-x/
+Design a recommendation system for Netflix,Glassdoor,Netflix,Machine Learning,Hard,System Design,10/06/2025,"https://www.glassdoor.com/Interview/Netflix-Machine-Learning-Questions-EI_IE11891.0,7_KO8,25.htm"
+Reverse a linked list in groups of k,LeetCode,Salesforce,Linked Lists,Medium,Technical Interview,10/06/2025,https://leetcode.com/problems/reverse-nodes-in-k-group/
+Implement a rate limiter for API requests,HackerRank,Uber,System Design,Hard,System Design,10/06/2025,https://www.hackerrank.com/challenges/rate-limiter
+Two Sum - Find two numbers that add up to target,LeetCode,Google,Arrays,Easy,Technical Interview,11/06/2025,https://leetcode.com/problems/two-sum/
+Design a distributed cache system,Glassdoor,Amazon,System Design,Hard,System Design,11/06/2025,"https://www.glassdoor.com/Interview/Amazon-System-Design-Questions-EI_IE6036.0,6_KO7,18.htm"
+Valid Parentheses - Check if string has valid brackets,LeetCode,Microsoft,Stack,Easy,Technical Interview,11/06/2025,https://leetcode.com/problems/valid-parentheses/
+Design a social media feed like Instagram,Glassdoor,Meta,System Design,Hard,System Design,11/06/2025,"https://www.glassdoor.com/Interview/Meta-Instagram-Questions-EI_IE40772.0,4_KO5,14.htm"
+Binary Tree Level Order Traversal,LeetCode,Apple,Trees,Medium,Technical Interview,11/06/2025,https://leetcode.com/problems/binary-tree-level-order-traversal/
+Majority Element - Find the majority element in an array,InterviewBit,Google,Greedy Algorithm,Easy,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/majority-element/
+Gas Station - Find the starting gas station index to complete the circuit,InterviewBit,Google,Greedy Algorithm,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/gas-station/
+Max Rectangle in Binary Matrix - Find the maximum area rectangle in binary matrix,InterviewBit,Google,Dynamic Programming,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/max-rectangle-in-binary-matrix/
+Distinct Subsequences - Count distinct subsequences of string S in string T,InterviewBit,Google,Dynamic Programming,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/distinct-subsequences/
+Palindrome Partitioning II - Minimum cuts needed for palindrome partitioning,InterviewBit,Google,Dynamic Programming,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/palindrome-partitioning-ii/
+Min Jumps Array - Minimum jumps needed to reach end of array,InterviewBit,Google,Greedy Algorithm,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/min-jumps-array/
+Edit Distance - Minimum operations to convert string A to string B,InterviewBit,Google,Dynamic Programming,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/edit-distance/
+Word Break - Check if string can be segmented into dictionary words,InterviewBit,Google,Dynamic Programming,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/word-break/
+Regular Expression II - Implement regular expression matching with support for . and *,InterviewBit,Google,Dynamic Programming,Hard,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/regular-expression-ii/
+Interleaving Strings - Check if string C is interleaving of strings A and B,InterviewBit,Google,Dynamic Programming,Hard,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/interleaving-strings/
+Two Sum - Find two numbers that add up to target,InterviewBit,Google,Arrays,Easy,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/2-sum/
+Valid Parentheses - Check if string has valid brackets,InterviewBit,Google,Stacks,Easy,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/generate-all-parentheses/
+Maximum Subarray - Find the maximum subarray sum,InterviewBit,Google,Arrays,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/max-sum-contiguous-subarray/
+Binary Tree Level Order Traversal,InterviewBit,Google,Trees,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/level-order/
+LRU Cache - Implement Least Recently Used cache,InterviewBit,Google,Hash Tables,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/lru-cache/
+Merge k Sorted Lists,InterviewBit,Google,Linked Lists,Hard,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/merge-k-sorted-lists/
+Longest Palindromic Substring,InterviewBit,Google,Strings,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/longest-palindromic-substring/
+Valid Anagram - Check if two strings are anagrams,InterviewBit,Google,Strings,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/anagrams/
+Climbing Stairs - Dynamic Programming problem,InterviewBit,Google,Dynamic Programming,Easy,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/stairs/
+Best Time to Buy and Sell Stock,InterviewBit,Google,Arrays,Easy,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/best-time-to-buy-and-sell-stocks-i/
+Binary Search implementation,InterviewBit,Google,Binary Search,Easy,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/sorted-insert-position/
+Graph traversal algorithms,InterviewBit,Google,Graph Algorithms,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/word-search-board/
+String matching algorithms,InterviewBit,Google,String Algorithms,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/implement-strstr/
+Tree traversal techniques,InterviewBit,Google,Tree Traversal,Easy,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/inorder-traversal/
+Sorting algorithms comparison,InterviewBit,Google,Sorting,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/wave-array/
+Bit manipulation tricks,InterviewBit,Google,Bit Manipulation,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/single-number/
+Binary Search Tree implementation,InterviewBit,Google,Binary Search Trees,Medium,Technical Interview,11/06/2025,https://www.interviewbit.com/problems/valid-bst-from-preorder/
+Compression and Decompression - Decompress a compressed string of format number[string],Tech Dev Guide,Google,Strings,Medium,Technical Interview,11/06/2025,https://techdevguide.withgoogle.com/resources/former-interview-question-compression-and-decompression/#!
+Volume of Lakes - Calculate the volume of water that can be trapped between bars,Tech Dev Guide,Google,Arrays,Medium,Technical Interview,11/06/2025,https://techdevguide.withgoogle.com/resources/former-interview-question-volume-of-lakes/#!
+Flatten Iterators - Implement a flatten iterator for nested iterators,Tech Dev Guide,Google,Data Structures,Medium,Technical Interview,11/06/2025,https://techdevguide.withgoogle.com/resources/former-interview-question-flatten-iterators/#!
+Find Longest Word - Find the longest word that can be formed from given letters,Tech Dev Guide,Google,Strings,Easy,Technical Interview,11/06/2025,https://techdevguide.withgoogle.com/resources/former-interview-question-find-longest-word/#!
+Word Squares - Generate all possible word squares from a list of words,Tech Dev Guide,Google,Backtracking,Hard,Technical Interview,11/06/2025,https://techdevguide.withgoogle.com/resources/former-interview-question-word-squares/#!
+Minesweeper - Implement the Minesweeper game logic,Tech Dev Guide,Google,Graph Algorithms,Medium,Technical Interview,11/06/2025,https://techdevguide.withgoogle.com/resources/former-interview-question-minesweeper/#!
+Matrix Rotation - Rotate a matrix by 90 degrees in-place,WorkAt.tech,Google,Arrays,Medium,Technical Interview,11/06/2025,https://workat.tech/problem-solving/practice/matrix-rotation
+Sliding Window Maximum - Find maximum element in each sliding window,WorkAt.tech,Google,Arrays,Hard,Technical Interview,11/06/2025,https://workat.tech/problem-solving/practice/sliding-window-maximum?src-list=/company/google/interview-questions/problem-solving
+Sudoku Solver - Solve a Sudoku puzzle using backtracking,WorkAt.tech,Google,Backtracking,Hard,Technical Interview,11/06/2025,https://workat.tech/problem-solving/practice/sudoku-solver?src-list=/company/google/interview-questions/problem-solving
+Best Time to Buy and Sell Stock IV - Maximum profit with at most k transactions,WorkAt.tech,Google,Dynamic Programming,Hard,Technical Interview,11/06/2025,https://workat.tech/problem-solving/practice/best-time-to-buy-and-sell-stock-iv?src-list=/company/google/interview-questions/problem-solving
